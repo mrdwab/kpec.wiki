@@ -7,6 +7,7 @@
 1. Check the input file format. These batch files are named according to what the batch file will convert.
 2. Make sure that you have a directory to store the output. The batch files default to looking for a folder called `"PAL_DVD_Format"`.
 3. Logos should be saved in the same directory as the *source* videos.
+4. Batch files and file names with spaces do not like each other. Replace spaces in file names with underscores (`_`) or some other character.
 
 ***Common conversions***
 
