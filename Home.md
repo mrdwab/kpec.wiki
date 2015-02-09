@@ -17,6 +17,8 @@
 
 # pdftk-related
 
+## Password protection and usage restrictions
+
 The [pdftk folder](https://github.com/mrdwab/kpec/tree/master/pdftk) contains all the files required to create encrypted PDFs. Download all the files to a local folder and open up the batch file in your text editor.
 
 ***Usage Notes***:
