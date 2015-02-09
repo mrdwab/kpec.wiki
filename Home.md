@@ -2,7 +2,7 @@
 
 ## Widescreen 16:9 to 4:3 aspect ratio
 
-***Notes***:
+***Usage Notes***:
 
 1. Check the input file format. These batch files are named according to what the batch file will convert.
 2. Make sure that you have a directory to store the output. The batch files default to looking for a folder called `"PAL_DVD_Format"`.
@@ -19,7 +19,7 @@
 
 The [pdftk folder](https://github.com/mrdwab/kpec/tree/master/pdftk) contains all the files required to create encrypted PDFs. Download all the files to a local folder and open up the batch file in your text editor.
 
-***Notes***:
+***Usage Notes***:
 
 1. Add your own password. It's presently set to "`somecrazypassword`".
 2. Use the "back.svg" file to create the "back.pdf"--Inkscape is a good tool to use to edit the SVG.
