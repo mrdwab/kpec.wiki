@@ -1,3 +1,7 @@
+# First things first...
+
+Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folder. It's recommended to unzip it to a folder named "`ffmpeg`" on your `C:\` drive and add the relevant values to your `PATH`. If you've unzipped the files to a folder named "`ffmpeg`", the `PATH` should be edited to include `;c:\ffmpeg\bin` at the end. Otherwise, you can copy the .exe to the folder where you are running the batch file from, but certain feathers (like subtitle burning) may not work correctly.
+
 # Video resizing
 
 ## Widescreen 16:9 to 4:3 aspect ratio
