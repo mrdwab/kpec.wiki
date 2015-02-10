@@ -4,7 +4,7 @@ Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folde
 
 # Video resizing
 
-## Widescreen 16:9 to 4:3 aspect ratio
+## Cropping: Widescreen 16:9 to 4:3 aspect ratio
 
 ***Usage Notes***:
 
