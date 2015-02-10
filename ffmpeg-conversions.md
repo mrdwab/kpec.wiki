@@ -12,13 +12,16 @@ Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folde
 2. Make sure that you have a directory to store the output. The batch files default to looking for a folder called `"PAL_DVD_Format"`.
 3. Logos should be saved in the same directory as the *source* videos.
 4. Batch files and file names with spaces do not like each other. Replace spaces in file names with underscores (`_`) or some other character.
+5. The simplest approach to adding a logo is to create a transparent full-screen PNG with the required elements in the required positions. This is easily done by editing [the "dvd_full_page_logo_copyright.svg" file](https://github.com/mrdwab/kpec/blob/master/ffmpeg/dvd_full_page_logo_copyright.svg). The image dimensions should be 720x576.
 
 ***Common conversions***
 
-* [Crop 1280x720 to 720x576 4:3 aspect ratio, convert to PAL DVD, and add the KPEC logo](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1280x720_to_720x576_cropped_LR_logo_avi_to_pal_dvd.bat)
-* [Crop 1920x1080 to 720x576 4:3 aspect ratio, and convert to PAL DVD](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1920x1080_to_720x576_cropped_LR_mov_to_pal_dvd.bat)
+* [Crop 1280x720 16:9 to 720x576 4:3 aspect ratio, convert to PAL DVD, and add the KPEC logo in the top right corner](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1280x720_to_720x576_cropped_LR_logo_avi_to_pal_dvd.bat)
+* [Crop 1920x1080 16:9 to 720x576 4:3 aspect ratio, and convert to PAL DVD](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1920x1080_to_720x576_cropped_LR_mov_to_pal_dvd.bat)
 
 (The above two files are almost identical with the exceptions being the input *format* and the lack of a logo in the second batch file.)
+
+* [Crop 1920x1080 16:9 to 720x576 4:3 aspect ratio, convert to PAL DVD, add the KPEC logo to the top left corner, and add a text copyright along the right video frame](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1920x1080_to_720x576_cropped_LR_logo_mov_to_pal_dvd.bat)
 
 ## Subtitle burning
 
