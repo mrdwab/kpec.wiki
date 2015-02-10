@@ -12,7 +12,7 @@ Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folde
 2. Make sure that you have a directory to store the output. The batch files default to looking for a folder called `"PAL_DVD_Format"`.
 3. Logos should be saved in the same directory as the *source* videos.
 4. Batch files and file names with spaces do not like each other. Replace spaces in file names with underscores (`_`) or some other character.
-5. The simplest approach to adding a logo is to create a transparent full-screen PNG with the required elements in the required positions. This is easily done by editing [the "dvd_full_page_logo_copyright.svg" file](https://github.com/mrdwab/kpec/blob/master/ffmpeg/dvd_full_page_logo_copyright.svg). The image dimensions should be 720x576.
+5. The simplest approach to adding a logo is to create a transparent full-screen PNG with the required elements in the required positions. This is easily done by editing [the "dvd_full_page_logo_copyright.svg" file](https://github.com/mrdwab/kpec/blob/master/ffmpeg/dvd_full_page_logo_copyright.svg). The image dimensions should be 720x576. Otherwise, you would need to calculate the position in which you want to place the logo.
 
 ***Common conversions***
 
