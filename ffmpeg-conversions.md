@@ -25,8 +25,6 @@ Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folde
 
 ## Resizing and subtitle burning
 
-* [Crop 16:9 input to 720x576 4:3 aspect ratio, convert to PAL DVD, add the KPEC logo to the top left corner, add a text copyright along the right of the video frame, and burn `.ass` subtitles into the video](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1920x1080_to_720x576_cropped_LR_logo_sub_mp4_to_pal_dvd.bat).
-
 ***Usage Notes***:
 
 1. Place the `.ass` files and your input video files in the same directory.
@@ -34,6 +32,7 @@ Be sure to install FFmpeg. The 32-bit Windows binaries are included in the folde
 3. Neither the video file name nor the subtitle file name should have spaces or quotes in them.
 4. Create a folder named `PAL_DVD_Format` in your input directory. Converted files would automatically be moved there.
 
+* [Crop 16:9 input to 720x576 4:3 aspect ratio, convert to PAL DVD, add the KPEC logo to the top left corner, add a text copyright along the right of the video frame, and burn `.ass` subtitles into the video](https://github.com/mrdwab/kpec/blob/master/ffmpeg/1920x1080_to_720x576_cropped_LR_logo_sub_mp4_to_pal_dvd.bat).
 ## Subtitle burning
 
 This script *only* adds the subtitles to videos that have already been converted to 720x576--it does not resize the video.
