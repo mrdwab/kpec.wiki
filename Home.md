@@ -20,4 +20,6 @@ Subdirectories | `dir /s`
 Tree view, just folders, ASCII | `tree /a`
 Tree view, with files, ASCII | `tree /f /a`
 
-Pipe the output to a file if you wish with `>` (example: `dir *.pdf /b > all_the_pdfs_in_this_folder.txt`).
+Pipe the output to a file if you wish with `>`. Example: 
+
+    dir *.pdf /b > all_the_pdfs_in_this_folder.txt`
