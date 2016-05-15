@@ -1,0 +1,5 @@
+# KPEC Trainer Activity instructions
+
+1. [Implementation Documentation Incentive](#)
+1. [Action Videos for Songs in the "Music" Modules](#)
+1. [Language Apps Research](#)
