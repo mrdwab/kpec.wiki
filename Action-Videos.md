@@ -1,6 +1,6 @@
 # Action Videos for Songs in the "Music" Modules
 
-Each pair of trainers would be given three rhymes to act out. The practicing and recording of the rhymes should be done together. The acting should be done according to the pace of the children's version of the rhyme---the same version typically used in classrooms.
+Each pair of trainers would be given three rhymes to act out. The practicing and recording of the rhymes should be done together. The acting should be done according to the pace of the children's version of the rhyme--the same version typically used in classrooms.
 
 ## Process
 
@@ -8,7 +8,7 @@ Each pair of trainers would be given three rhymes to act out. The practicing and
 1. Plan out EVERY line, deciding how the miming or action would be done.
 1. Record your video.
 1. Review the video to see that the actions were *perfectly done* and were *fully visible*. The best videos will be directly used as teacher resources. NOTE: *We will be replacing the sound with the original music, so it is not important that the sound quality be good.*
-1. If the video is not perfect, please re-record the entire video---doing so will give you more practice and would likely result in a smoother video. Only in rare cases should you decide to re-record just a portion---editing would be significant extra work, whether for you or for us.
+1. If the video is not perfect, please re-record the entire video--doing so will give you more practice and would likely result in a smoother video. Only in rare cases should you decide to re-record just a portion--editing would be significant extra work, whether for you or for us.
 1. Save your full-resolution copy and send us a review copy.
 
 ## Points to note
