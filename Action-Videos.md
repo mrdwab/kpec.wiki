@@ -34,4 +34,4 @@ The easiest way to do this would be to use a tool like [XMedia Recode](http://ww
 
 Once you've created the review copy, use WeTransfer or a similar tool to transfer the file. Later, we would ask for the full-resolution versions of the videos we may want to use, or you can give them to us the next time you visit the HO.
 
-![](http://imgur.com/a/vee2n)
+[Imgur](http://i.imgur.com/dGJ93tg.png)
