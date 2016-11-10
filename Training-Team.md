@@ -6,6 +6,10 @@
 
 # Resources
 
+## Documents
+
+1. [[Getting Some Terms Straight: Mission 2i, Reference Schools, and Champion Schools|Mission 2i, Reference Schools, and Champion Schools]]
+
 ## Videos
 
 * Vish speaks about Mission 2i
