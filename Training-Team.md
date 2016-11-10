@@ -8,7 +8,7 @@
 
 ## Documents
 
-1. [[Getting Some Terms Straight: Mission 2i, Reference Schools, and Champion Schools|Mission 2i, Reference Schools, and Champion Schools]]
+1. [[Mission 2i, Reference Schools, and Champion Schools|Getting Some Terms Straight: Mission 2i, Reference Schools, and Champion Schools]]
 
 ## Videos
 
